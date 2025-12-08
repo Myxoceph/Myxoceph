@@ -2,8 +2,7 @@
 
 <h3 align="center">An eager software engineer who is currently studying at 42 Kocaeli</h3>
 
-[![abakirca's 42 stats](https://badge.mediaplus.ma/water/abakirca?1337Badge=off&UM6P=off)](https://github.com/oakoudad/badge42)
-
+<p align="center"><a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/water/abakirca?1337Badge=off&UM6P=off" alt="abakirca's 42 stats" /></a>
 
 - <\\> I’m currently working on [ft_transcendence](https://github.com/MustafaBaypara/ft_transcendence)
 
