@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/water/abakirca?1337Badge=off&UM6P=off" alt="abakirca's 42 stats" /></a>
 
-- <\\> I’m currently working on [ft_transcendence](https://github.com/MustafaBaypara/ft_transcendence)
+- <\\> I’m currently working on [ft_transcendence](https://github.com/Myxoceph/ft_transcendence)
 
 - 👨‍💻 All of my projects are available [here](https://github.com/Myxoceph?tab=repositories)
 
