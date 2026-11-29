@@ -9,7 +9,9 @@
   <a href="https://myxoceph.com/contact"><img src="assets/menu-contact.svg" width="100%" alt="Contact"></a>
 </p>
 
-I'm a backend developer from **42 Kocaeli** (Common Core complete, now in the Advanced track). I started low-level — a Unix shell, an IRC server and a ray tracer in C/C++ — and now build services with **Node.js/Fastify** and **Python/FastAPI** on **PostgreSQL**, shipped with **Docker**. I've entered three hackathons and won all three, owning the backend every time.
+<p align="center">
+  <img src="assets/briefing.svg" width="100%" alt="I'm a backend developer from 42 Kocaeli (Common Core complete, now in the Advanced track). I started low-level — a Unix shell, an IRC server and a ray tracer in C/C++ — and now build services with Node.js/Fastify and Python/FastAPI on PostgreSQL, shipped with Docker. I've entered three hackathons and won all three, owning the backend every time.">
+</p>
 
 <p align="center">
   <img src="assets/stats.svg" width="100%" alt="Player stats: 3/3 hackathons won, 42 Common Core complete, skill bars for C, C++, systems, Node.js, Docker, PostgreSQL, TypeScript and Python.">
