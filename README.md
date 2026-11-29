@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/b977f091-567d-43f4-bd1b-560baa3140a4
+https://github.com/user-attachments/assets/ad0b8b9d-c383-4aa2-942c-37a0e20104dd
 
 <p align="center">
   <a href="https://myxoceph.com"><img src="assets/hero.svg" width="100%" alt="Ahmet Bakırcan — Backend Developer. 3× hackathon winner."></a>
